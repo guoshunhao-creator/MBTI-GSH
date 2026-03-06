@@ -1,0 +1,12 @@
+    1 # Backend
+    2 backend/__pycache__/
+    3 backend/venv/
+    4 .env
+    5
+    6 # Frontend
+    7 frontend/node_modules/
+    8 frontend/dist/
+    9 frontend/.eslintcache
+   10
+   11 # OS
+   12 .DS_Store
